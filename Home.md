@@ -1,0 +1,1 @@
+Welcome to the deal-spot wiki![affiliate_deals_site.zip](https://github.com/user-attachments/files/21918535/affiliate_deals_site.zip)
